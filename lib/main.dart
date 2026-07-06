@@ -2,20 +2,18 @@ import 'package:flutter/material.dart';
 import 'package:firebase_core/firebase_core.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'core/di/injection.dart';
+import 'firebase_options.dart';
 
 void main() async {
   WidgetsFlutterBinding.ensureInitialized();
 
-  // Initialize Dependency Injection
-  configureDependencies();
-
-  // NOTE: Firebase initialization is commented out until configuration files
-  // (google-services.json / GoogleService-Info.plist) are added.
-  /*
+  // Initialize Firebase
   await Firebase.initializeApp(
     options: DefaultFirebaseOptions.currentPlatform,
   );
-  */
+
+  // Initialize Dependency Injection
+  configureDependencies();
 
   runApp(
     const ProviderScope(
