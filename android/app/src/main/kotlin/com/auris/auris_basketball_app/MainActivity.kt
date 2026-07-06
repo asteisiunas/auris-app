@@ -1,0 +1,5 @@
+package com.auris.auris_basketball_app
+
+import io.flutter.embedding.android.FlutterActivity
+
+class MainActivity : FlutterActivity()
