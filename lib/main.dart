@@ -3,6 +3,7 @@ import 'package:firebase_core/firebase_core.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'core/di/injection.dart';
 import 'firebase_options.dart';
+import 'core/theme/app_theme.dart';
 import 'features/auth/presentation/pages/login_page.dart';
 import 'features/auth/presentation/providers/auth_providers.dart';
 
@@ -33,10 +34,8 @@ class AurisBasketballApp extends ConsumerWidget {
 
     return MaterialApp(
       title: 'Auris Basketball',
-      theme: ThemeData(
-        colorScheme: ColorScheme.fromSeed(seedColor: Colors.orange),
-        useMaterial3: true,
-      ),
+      debugShowCheckedModeBanner: false,
+      theme: AppTheme.light,
       home: userAsync.when(
         data: (user) => user != null ? const HomePage() : const LoginPage(),
         loading: () => const Scaffold(body: Center(child: CircularProgressIndicator())),
