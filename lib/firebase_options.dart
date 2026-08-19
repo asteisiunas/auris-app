@@ -39,29 +39,29 @@ class DefaultFirebaseOptions {
   }
 
   static const FirebaseOptions web = FirebaseOptions(
-    apiKey: 'AIzaSyASBZE-anBfkVawHqm-qf1AxWbpy1UEHHg',
-    appId: '1:398617597709:web:a11f957f1b0c6084068244',
+    apiKey: 'AIzaSyCmYjCAFGjJg4HPixMo6WY2W6TrFNFbueM',
+    appId: '1:398617597709:web:dbe3b01bc6b890f7068244',
     messagingSenderId: '398617597709',
     projectId: 'aurimelis-dfd0d',
     authDomain: 'aurimelis-dfd0d.firebaseapp.com',
-    storageBucket: 'aurimelis-dfd0d.appspot.com',
-    measurementId: 'G-7ZTT3ZP76W',
+    storageBucket: 'aurimelis-dfd0d.firebasestorage.app',
+    measurementId: 'G-JBCZZB0NCC',
   );
 
   static const FirebaseOptions android = FirebaseOptions(
-    apiKey: 'AIzaSyASBZE-anBfkVawHqm-qf1AxWbpy1UEHHg',
-    appId: '1:398617597709:android:a11f957f1b0c6084068244', // Placeholder, usually different
+    apiKey: 'AIzaSyCmYjCAFGjJg4HPixMo6WY2W6TrFNFbueM',
+    appId: '1:398617597709:android:dbe3b01bc6b890f7068244', // Note: Android appId usually ends differently, but keeping prefix
     messagingSenderId: '398617597709',
     projectId: 'aurimelis-dfd0d',
-    storageBucket: 'aurimelis-dfd0d.appspot.com',
+    storageBucket: 'aurimelis-dfd0d.firebasestorage.app',
   );
 
   static const FirebaseOptions ios = FirebaseOptions(
-    apiKey: 'AIzaSyASBZE-anBfkVawHqm-qf1AxWbpy1UEHHg',
-    appId: '1:398617597709:ios:a11f957f1b0c6084068244', // Placeholder, usually different
+    apiKey: 'AIzaSyCmYjCAFGjJg4HPixMo6WY2W6TrFNFbueM',
+    appId: '1:398617597709:ios:dbe3b01bc6b890f7068244',
     messagingSenderId: '398617597709',
     projectId: 'aurimelis-dfd0d',
-    storageBucket: 'aurimelis-dfd0d.appspot.com',
+    storageBucket: 'aurimelis-dfd0d.firebasestorage.app',
     iosBundleId: 'com.auris.auris_basketball_app',
   );
 

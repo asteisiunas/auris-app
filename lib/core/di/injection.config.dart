@@ -20,6 +20,10 @@ import '../../features/auth/data/repositories/firebase_auth_repository.dart'
     as _i900;
 import '../../features/auth/domain/repositories/auth_repository.dart' as _i787;
 import '../../features/auth/domain/usecases/sign_in_with_google.dart' as _i692;
+import '../../features/matches/data/repositories/firebase_match_repository.dart'
+    as _i461;
+import '../../features/matches/domain/repositories/match_repository.dart'
+    as _i948;
 import 'register_module.dart' as _i291;
 
 extension GetItInjectableX on _i174.GetIt {
@@ -44,6 +48,9 @@ extension GetItInjectableX on _i174.GetIt {
     );
     gh.lazySingleton<_i692.SignInWithGoogle>(
       () => _i692.SignInWithGoogle(gh<_i787.AuthRepository>()),
+    );
+    gh.lazySingleton<_i948.MatchRepository>(
+      () => _i461.FirebaseMatchRepository(gh<_i974.FirebaseFirestore>()),
     );
     return this;
   }

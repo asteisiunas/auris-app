@@ -33,14 +33,39 @@ Auris Basketball App empowers administrators to manage basketball match statisti
 
 ## Getting Started
 
-### Prerequisites
+Refer to the [SETUP_GUIDE.md](SETUP_GUIDE.md) for detailed instructions on how to run the project locally using Docker and Firebase Emulators.
 
-- Flutter SDK
-- Firebase Account & Project
+### Quick Start:
+1. `flutter pub get`
+2. `flutter build web`
+3. `docker compose up --build`
+4. Visit `http://localhost:9999`
 
-### Installation
+## Firebase
 
-1. Clone the repository
-2. Run `flutter pub get`
-3. Configure Firebase (add `google-services.json` for Android and `GoogleService-Info.plist` for iOS)
-4. Run `flutter run`
+### Web App
+
+// Import the functions you need from the SDKs you need
+import { initializeApp } from "firebase/app";
+import { getAnalytics } from "firebase/analytics";
+// TODO: Add SDKs for Firebase products that you want to use
+// https://firebase.google.com/docs/web/setup#available-libraries
+
+// Your web app's Firebase configuration
+// For Firebase JS SDK v7.20.0 and later, measurementId is optional
+const firebaseConfig = {
+apiKey: "AIzaSyCmYjCAFGjJg4HPixMo6WY2W6TrFNFbueM",
+authDomain: "aurimelis-dfd0d.firebaseapp.com",
+projectId: "aurimelis-dfd0d",
+storageBucket: "aurimelis-dfd0d.firebasestorage.app",
+messagingSenderId: "398617597709",
+appId: "1:398617597709:web:dbe3b01bc6b890f7068244",
+measurementId: "G-JBCZZB0NCC"
+};
+
+// Initialize Firebase
+const app = initializeApp(firebaseConfig);
+const analytics = getAnalytics(app);
+
+firebase deploy --only hosting:auris-basketball
+

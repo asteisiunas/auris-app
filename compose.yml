@@ -1,0 +1,13 @@
+services:
+  app:
+    build: .
+    ports:
+      - "9999:80"
+      - "4000:4000"
+      - "9099:9099"
+      - "8081:8080"
+    volumes:
+      - ./build/web:/usr/share/nginx/html:ro
+      - ./firebase.json:/app/firebase.json
+      - ./firestore.rules:/app/firestore.rules
+    restart: always

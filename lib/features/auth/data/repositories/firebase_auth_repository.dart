@@ -32,6 +32,8 @@ class FirebaseAuthRepository implements AuthRepository {
   @override
   Future<Either<Failure, User>> signInWithGoogle() async {
     try {
+      print('FirebaseAuthRepository: Starting signInWithGoogle');
+      // For Web, we sometimes need to trigger the sign in differently or provide clientId
       final googleUser = await _googleSignIn.signIn();
       if (googleUser == null) return Left(AuthFailure());
 

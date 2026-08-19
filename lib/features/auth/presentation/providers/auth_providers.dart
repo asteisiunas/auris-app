@@ -19,11 +19,23 @@ class AuthController extends _$AuthController {
 
   Future<void> loginWithGoogle() async {
     state = const AsyncValue.loading();
-    final result = await getIt<SignInWithGoogle>()(NoParams());
-    result.fold(
-      (failure) => state = AsyncValue.error(failure, StackTrace.current),
-      (user) => state = const AsyncValue.data(null),
-    );
+    print('Starting Google Login...');
+    try {
+      final result = await getIt<SignInWithGoogle>()(NoParams());
+      result.fold(
+        (failure) {
+          print('Login Failure: $failure');
+          state = AsyncValue.error(failure, StackTrace.current);
+        },
+        (user) {
+          print('Login Success: ${user.email}');
+          state = const AsyncValue.data(null);
+        },
+      );
+    } catch (e, stack) {
+      print('Login Error: $e');
+      state = AsyncValue.error(e, stack);
+    }
   }
 
   Future<void> logout() async {
